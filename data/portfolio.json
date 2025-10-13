@@ -1,0 +1,92 @@
+{
+  "profile": {
+    "name": "Haris Khalid",
+    "title": "Mern Stack Developer",
+    "bio": "Passionate developer creating innovative web solutions with modern technologies. I specialize in React, Next.js, and building scalable applications.",
+    "avatar": "/placeholder.svg?height=200&width=200",
+    "location": "Lahore, Pakistan",
+    "email": "harisbinkhalid94@gmail.com",
+    "phone": "03324670161",
+    "website": "https://yourwebsite.com",
+    "social": {
+      "github": "https://github.com/HarisKhandev",
+      "linkedin": "http://linkedin.com/in/haris-khalid-81a1ba20b",
+      "twitter": "https://twitter.com/yourusername"
+    }
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "technologies": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
+    },
+    {
+      "category": "Backend",
+      "technologies": ["Node.js", "Express", "Python", "PostgreSQL", "MongoDB"]
+    },
+    {
+      "category": "Tools & Others",
+      "technologies": ["Git", "Docker", "AWS", "Vercel", "Figma"]
+    }
+  ],
+  "projects": [
+   {
+  "id": "1",
+  "title": "Learning Management System",
+  "description": "A full-featured platform for managing online courses, student enrollment, progress tracking, and instructor dashboards with secure payment integration.",
+  "image": "/awefera.jpeg?height=300&width=500",
+  "technologies": ["Next.js", "Stripe", "PostgreSQL", "Tailwind CSS", "TypeScript"],
+  "liveUrl": "https://awfera.com/",
+  "featured": true
+},
+
+{
+  "id": "2",
+  "title": "Online Prescription System",
+  "description": "A healthcare platform where doctors can add patient details, record vitals, and generate prescriptions. Patients can securely log in to view and access their prescriptions anytime.",
+  "image": "/medrxonline.jpeg?height=300&width=500",
+  "technologies": ["Next.js", "Node.js", "PostgreSQL", "Tailwind CSS", "TypeScript"],
+  "liveUrl": "https://med-rx-online.vercel.app/",
+  "featured": true
+},
+
+   {
+  "id": "3",
+  "title": "Logistics Management Website",
+  "description": "A professional logistics platform showcasing services, shipment solutions, and contact integrations to streamline business operations and client communication.",
+  "image": "/lmkg.png?height=300&width=500",
+  "technologies": ["Next.js", "NodeMailer", "Tailwind CSS", "TypeScript"],
+  "liveUrl": "https://www.lmkgbusinesssolutions.com/",
+  "githubUrl": "",
+  "featured": false
+},
+   {
+  "id": "4",
+  "title": "Social Media Posting Platform",
+  "description": "A centralized web platform that allows users to create, schedule, and publish posts across multiple social media channels from a single website, simplifying content distribution and audience engagement.",
+  "image": "/brandMind.png?height=300&width=500",
+  "technologies": ["React.js", ".net", "bootstrap" , "GoogleAuth", "FaceBookAuth"],
+  "liveUrl": "",
+  "githubUrl": "",
+  "featured": true
+},
+  {
+  "id": "5",
+  "title": "Telemedicine Platform",
+  "description": "A telehealth platform enabling secure video consultations between doctors and patients, real-time chat, and digital prescriptions. It streamlines remote healthcare delivery by allowing patients to connect with doctors, discuss health concerns, and receive prescribed medications online.",
+  "image": "/intelihealth.png?height=300&width=500",
+  "technologies": ["React.js", "Vonage", "Socket.io", ".NET", "Bootstrap"],
+  "liveUrl": "",
+  "githubUrl": "",
+  "featured": false
+}
+  ],
+  "experience": [
+  {
+    "company": "Xeven Solutions",
+    "position": "Senior MERN Stack Developer",
+    "duration": "2021 - Present",
+    "description": "Architected and developed end-to-end web applications using MongoDB, Express, React, and Node.js. Led a team of developers to deliver scalable solutions serving 100k+ users. Optimized React components and server-side APIs, achieving a 40% performance improvement. Improved code quality through code reviews, and collaborated with cross-functional teams to deliver projects on time."
+  }
+]
+
+}
